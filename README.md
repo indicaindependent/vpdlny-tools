@@ -1,3 +1,5 @@
+> **This page now lives in the [IIM hub](https://github.com/indicaindependent/iim-hub/blob/main/vpdlny/README.md)**, where it is kept up to date. This repository stays public so older links keep working.
+
 <div align="center">
 
 # VPDLNY TOOLS
